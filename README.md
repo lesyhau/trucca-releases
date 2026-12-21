@@ -17,6 +17,8 @@ Give Trúc Ca a song's recording and its lyrics, and a flute sheet or the notes 
 
 This repository holds the downloads, not the source code. [Report a problem or ask a question](https://github.com/lesyhau/trucca-releases/issues).
 
+[Privacy Policy](https://lesyhau.github.io/trucca/privacy/) - [Terms of Use](https://lesyhau.github.io/trucca/terms/)
+
 ## Tiếng Việt
 
 Đưa cho Trúc Ca bản thu của bài hát và lời bài hát, cùng bản cảm âm hoặc nốt nhạc nếu bạn có. Trúc Ca căn từng chữ theo tiếng hát, xếp các dòng lên một mẫu video và làm video ở năm tông. Bạn kiểm tra thời gian trong trình chỉnh sửa, rồi xuất video hoặc tải lên YouTube.
@@ -28,6 +30,8 @@ This repository holds the downloads, not the source code. [Report a problem or a
 - **Miễn phí** trong giai đoạn dùng sớm.
 
 Kho này chứa tệp tải về, không có mã nguồn. [Báo lỗi hoặc đặt câu hỏi](https://github.com/lesyhau/trucca-releases/issues).
+
+[Chính sách quyền riêng tư](https://lesyhau.github.io/trucca/vi/privacy/) - [Điều khoản sử dụng](https://lesyhau.github.io/trucca/vi/terms/)
 
 ---
 
