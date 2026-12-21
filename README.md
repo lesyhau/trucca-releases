@@ -1,6 +1,6 @@
 <p align="center"><img src="icon.png" width="128" alt=""></p>
 <h1 align="center">Trúc Ca</h1>
-<p align="center">Karaoke videos from your songs, in five tones, with notes when you have them.<br>Làm video karaoke từ bài hát của bạn, ở năm tông, kèm nốt nhạc khi bạn có.</p>
+<p align="center">Karaoke videos from your songs, in five tones, with notes when you have them.<br>Làm video karaoke từ bài hát của bạn, ở năm tone, kèm nốt nhạc khi bạn có.</p>
 <p align="center"><a href="https://github.com/lesyhau/trucca-releases/releases/latest"><b>Download for Windows / Tải cho Windows</b></a></p>
 
 ![Trúc Ca](screenshot.png)
@@ -21,7 +21,7 @@ This repository holds the downloads, not the source code. [Report a problem or a
 
 ## Tiếng Việt
 
-Đưa cho Trúc Ca bản thu của bài hát và lời bài hát, cùng bản cảm âm hoặc nốt nhạc nếu bạn có. Trúc Ca căn từng chữ theo tiếng hát, xếp các dòng lên một mẫu video và làm video ở năm tông. Bạn kiểm tra thời gian trong trình chỉnh sửa, rồi xuất video hoặc tải lên YouTube.
+Đưa cho Trúc Ca bản thu của bài hát và lời bài hát, cùng bản cảm âm hoặc nốt nhạc nếu bạn có. Trúc Ca căn từng chữ theo tiếng hát, xếp các dòng lên một mẫu video và làm video ở năm tone. Bạn kiểm tra thời gian trong trình chỉnh sửa, rồi xuất video hoặc tải lên YouTube.
 
 - **Cần có** Windows 10 hoặc 11, 64-bit. Cài đặt cần khoảng 1 GB, và thêm vài GB cho công cụ làm video, được tải về khi bạn cài chúng lần đầu.
 - **Cài đặt:** mở tệp cài đặt trong [bản mới nhất](https://github.com/lesyhau/trucca-releases/releases/latest). Tệp chưa có chứng chỉ ký của Windows nên Windows có thể cảnh báo: chọn **More info**, rồi **Run anyway**. Trình cài đặt sẽ hỏi nơi lưu bài hát của bạn.
