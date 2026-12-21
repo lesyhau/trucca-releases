@@ -1,7 +1,7 @@
 <p align="center"><img src="icon.png" width="128" alt=""></p>
 <h1 align="center">Trúc Ca</h1>
 <p align="center">Karaoke videos from your songs, in five tones, with notes when you have them.<br>Làm video karaoke từ bài hát của bạn, ở năm tone, kèm nốt nhạc khi bạn có.</p>
-<p align="center"><a href="https://github.com/lesyhau/trucca-releases/releases/latest"><b>Download for Windows / Tải cho Windows</b></a></p>
+<p align="center"><a href="https://trucca.truc.studio/download"><b>Download for Windows / Tải cho Windows</b></a></p>
 
 ![Trúc Ca](screenshot.png)
 
