@@ -1,36 +1,34 @@
 <p align="center"><img src="icon.png" width="128" alt=""></p>
-<h1 align="center">Trúc Ca</h1>
-<p align="center">Karaoke videos from your songs, in five tones, with notes when you have them.<br>Làm video karaoke từ bài hát của bạn, ở năm tone, kèm nốt nhạc khi bạn có.</p>
-<p align="center"><a href="https://trucca.truc.studio/download"><b>Download for Windows / Tải cho Windows</b></a></p>
+<h1 align="center">Trúc Kara</h1>
+<p align="center">Karaoke videos from the original singing, made with AI.<br>Video karaoke từ tiếng hát gốc, làm bằng AI.</p>
+<p align="center"><a href="https://truc.studio/en/truckara/">truc.studio/truckara</a></p>
 
 ## English
 
-Give Trúc Ca a song's recording and its lyrics, and a flute sheet or the notes if you have them. It times every word to the singing, lays the lines out on a template, and makes the video in five tones. You check the timing in its editor, then export the videos or upload them to YouTube.
+An AI-powered pipeline turns a song's original singing, lyrics and music sheet into karaoke videos: the voice separated, every word timed to the singing, the notes read off the sheet. Check the result in the editor, choose a template, then export or upload to YouTube.
 
-- **Needs** Windows 10 or 11, 64-bit. It takes about 300 MB to install, and several GB more for the video tools and models, which download the first time you need them.
-- **Install:** open the setup file from [the latest release](https://github.com/lesyhau/trucca-releases/releases/latest). The file is not signed with a Windows certificate yet, so Windows may warn you: choose **More info**, then **Run anyway**.
-- **Updates** download by themselves, and are installed when you press the button in the title bar. Settings, General, Updates chooses how often Trúc Ca looks, and whether it downloads by itself.
-- **Your songs stay on your computer.** Trúc Ca goes online to download its video tools and the models they use, to look for updates here on GitHub, to upload to YouTube when you choose to, to check a license key you enter, and to send a problem report when you press Send report. With Send usage counts turned on in Settings, General, Trúc Ca also helps us count installations once a day. The [privacy policy](https://trucca.truc.studio/en/privacy/) says exactly what is sent.
-- **Free** to use. Each Early Access version also exports and uploads for free for 6 months after its release; after that, exporting and uploading need a newer version or a license key.
+- **Export and publish** videos up to 4K and 9:16 short clips, saved on your computer or uploaded to YouTube.
+- **Needs** Windows 10 or 11, 64-bit. About 300 MB to install, and several GB more for the video tools and models, downloaded the first time they are needed.
+- **Your songs stay on your computer**, and every AI model runs there. The [privacy policy](https://truc.studio/en/truckara/privacy/) says what Trúc Kara sends, and when.
+- **Pricing** is on [truc.studio](https://truc.studio/en/truckara/#pricing).
 
-This repository holds the downloads, not the source code. To report a problem, use **Report a problem** (in the Help menu) in the app, or [the form on truc.studio](https://truc.studio/en/report/?app=trucca).
+This repository holds the downloads, not the source code. The first Early Access version is coming soon. To report a problem, use **Help > Report a problem** in the app, or [the form on truc.studio](https://truc.studio/en/report/?app=trucca).
 
-[Privacy Policy](https://trucca.truc.studio/en/privacy/) - [Terms of Use](https://trucca.truc.studio/en/terms/)
+[Privacy Policy](https://truc.studio/en/truckara/privacy/) - [Terms of Use](https://truc.studio/en/truckara/terms/)
 
 ## Tiếng Việt
 
-Đưa cho Trúc Ca bản thu của bài hát và lời bài hát, cùng bản cảm âm hoặc nốt nhạc nếu bạn có. Trúc Ca căn từng chữ theo tiếng hát, xếp các dòng lên một mẫu video và làm video ở năm tone. Bạn kiểm tra thời gian trong trình chỉnh sửa, rồi xuất video hoặc tải lên YouTube.
+Quy trình dùng AI biến tiếng hát gốc, lời và bản nhạc của bài hát thành video karaoke: tách giọng hát, căn từng chữ theo tiếng hát, đọc nốt từ bản nhạc. Kiểm tra lại trong trình chỉnh sửa, chọn mẫu, rồi xuất video hoặc tải lên YouTube.
 
-- **Cần có** Windows 10 hoặc 11, 64-bit. Cài đặt cần khoảng 300 MB, và thêm vài GB cho công cụ làm video và các mô hình, được tải về khi bạn cần chúng lần đầu.
-- **Cài đặt:** mở tệp cài đặt trong [bản mới nhất](https://github.com/lesyhau/trucca-releases/releases/latest). Tệp chưa có chứng chỉ ký của Windows nên Windows có thể cảnh báo: chọn **More info**, rồi **Run anyway**.
-- **Bản cập nhật** tự tải về, và được cài khi bạn bấm nút trên thanh tiêu đề. Cài đặt, Chung, Cập nhật chọn bao lâu Trúc Ca tìm một lần, và có tự tải về không.
-- **Bài hát nằm lại trên máy của bạn.** Trúc Ca lên mạng để tải công cụ làm video và các mô hình chúng dùng, tìm bản cập nhật từ GitHub, tải video lên YouTube khi bạn chọn, kiểm tra mã giấy phép bạn nhập, và gửi báo lỗi khi bạn bấm Gửi báo lỗi. Khi bạn bật Gửi số liệu sử dụng trong Cài đặt, Chung, Trúc Ca còn giúp chúng tôi đếm số lượt cài đặt, mỗi ngày một lần. [Chính sách quyền riêng tư](https://trucca.truc.studio/privacy/) nói rõ những gì được gửi.
-- **Miễn phí** khi dùng. Mỗi phiên bản Early Access còn được xuất và tải video lên miễn phí trong 6 tháng kể từ khi phát hành; sau đó, xuất và tải lên cần phiên bản mới hơn hoặc mã giấy phép.
+- **Xuất và đăng** video tới 4K và đoạn ngắn 9:16, lưu trên máy hoặc tải lên YouTube.
+- **Cần có** Windows 10 hoặc 11, 64-bit. Cài đặt cần khoảng 300 MB, và thêm vài GB cho công cụ làm video và các mô hình, được tải về khi cần lần đầu.
+- **Bài hát nằm lại trên máy của bạn**, và mọi mô hình AI đều chạy trên máy. [Chính sách quyền riêng tư](https://truc.studio/truckara/privacy/) nói rõ Trúc Kara gửi gì, và khi nào.
+- **Giá** có trên [truc.studio](https://truc.studio/truckara/#pricing).
 
-Kho này chứa tệp tải về, không có mã nguồn. Để báo lỗi, dùng **Báo lỗi** (trong menu Trợ giúp) trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/report/?app=trucca).
+Kho này chứa tệp tải về, không có mã nguồn. Phiên bản Early Access đầu tiên sắp ra mắt. Để báo lỗi, dùng **Trợ giúp > Báo lỗi** trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/report/?app=trucca).
 
-[Chính sách quyền riêng tư](https://trucca.truc.studio/privacy/) - [Điều khoản sử dụng](https://trucca.truc.studio/terms/)
+[Chính sách quyền riêng tư](https://truc.studio/truckara/privacy/) - [Điều khoản sử dụng](https://truc.studio/truckara/terms/)
 
 ---
 
-Copyright (C) 2026 Le Sy Hau. All rights reserved. The work of others built into Trúc Ca is listed with its licenses in `THIRD-PARTY-NOTICES.txt`, installed beside the app.
+Copyright (C) 2026 Le Sy Hau. All rights reserved. The work of others built into Trúc Kara is listed with its licenses in `THIRD-PARTY-NOTICES.txt`, installed beside the app.
